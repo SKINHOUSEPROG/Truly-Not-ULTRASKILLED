@@ -4,4 +4,4 @@ Hello hello! My name is *something something* and I like **stuff**
 ---
 > Pretty cool
 ---
-Want to see some more stuff? Click here ---> [Click This](./stuff.md)
+Want to see some more stuff? Click here ---> [Click This](./stuff.md) but NOT [this](./What.md)
